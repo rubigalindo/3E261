@@ -1,0 +1,47 @@
+@startuml
+Class Usuario
+Class Vecino
+Class Felix
+Class Ralph
+Class Edificio
+Class Ladrillo
+Class Ventana
+Class Vidrio
+Class Pay
+Class Lodo
+Class Azotea
+Class Vida
+Class Dialogo
+Class Jugador
+Class Puntaje
+Class Medalla
+Class Escalera
+Class Gene
+Class Mary
+Class Roy
+Class Don
+Class Deanna
+Class Nell
+Class Norwood
+Class Lucy
+Class Meg
+Class Nolan
+Class Nivel
+Class Escenario
+Class Tronco
+Class Maquina
+Gene --|> Vecino
+Mary --|> Vecino
+Roy --|> Vecino
+Don --|> Vecino
+Deanna --|> Vecino
+Nell --|> Vecino
+Norwood --|> Vecino
+Meg --|> Vecino
+Nolan --|> Vecino
+Felix *-- Martillo
+Felix o-- Medalla
+Felix *-- "3" Vida
+Vecino o-- Pay
+
+@enduml
