@@ -1,4 +1,5 @@
 @startuml
+Class Personaje
 Class Usuario
 Class Vecino
 Class Felix
@@ -12,7 +13,6 @@ Class Lodo
 Class Azotea
 Class Vida
 Class Dialogo
-Class Jugador
 Class Puntaje
 Class Medalla
 Class Escalera
@@ -39,9 +39,32 @@ Nell --|> Vecino
 Norwood --|> Vecino
 Meg --|> Vecino
 Nolan --|> Vecino
+Lucy --|> Vecino
 Felix *-- Martillo
 Felix o-- Medalla
 Felix *-- "3" Vida
 Vecino o-- Pay
-
+Personaje o-- Dialogo
+Felix --|> Personaje
+Ralph --|> Personaje
+Edificio *-- "*" Ladrillo
+Edificio *-- "*" Ventana
+Escenario *-- "1" Edificio
+Escenario *-- "1" Tronco
+Escenario *-- "2" Maquina
+Usuario *-- Puntaje
+Ralph o-- Lodo
+Vecino --|> Personaje
+Edificio *-- Escalera
+Usuario *-- Nivel
+Edificio *-- Azotea
+Ventana *-- "1...5" Vidrio
+Class Felix{
++Reparar(Edificio)
++Comer(Pay)
++Recibir(Medalla)
+}
+Class Vecino{
++Ofrecer(Pay)
+}
 @enduml
